@@ -11,7 +11,7 @@ body {
   flex-direction: column; /* logo em cima, links embaixo */
   align-items: center;    /* centraliza horizontalmente */
   justify-content: center;
-  background-color: rgb(253, 240, 7);
+  background-color:  #ffcc00;
   padding: 10px 0;
   position: sticky;
   top: 0;
@@ -142,3 +142,4 @@ body {
     gap: 10px;
   }
 }
+
